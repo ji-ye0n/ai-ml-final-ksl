@@ -1,0 +1,20 @@
+{
+  "K": 5,
+  "tag": "baseline",
+  "features": "pose",
+  "input_shape": [
+    30,
+    99
+  ],
+  "best_val_acc_mean": 0.7052,
+  "best_val_acc_std": 0.0838,
+  "last_val_acc_mean": 0.6091,
+  "last_val_acc_std": 0.0874,
+  "per_class_recall_summed_cm": {
+    "again": 0.2,
+    "dontknow": 0.6538,
+    "goodwork": 0.64,
+    "know": 0.8966,
+    "slow": 0.9211
+  }
+}

@@ -1,0 +1,27 @@
+# 영상은 올리지 않음 (가이드: 키포인트만)
+*.mp4
+*.mov
+*.MOV
+*.avi
+data/raw_videos/
+data/test_videos/
+data/test_sequences/
+data/test_clips/
+results/demo/
+
+# 다시 만들 수 있는 중간 파일·용량 큰 폴더
+data/dataset/
+data/dataset_repeat/
+data/output/
+results/**/fold*/best_mlp.pth
+checkpoints/best_mlp.pth
+
+# 외부 도구·임시
+tools/
+_to_delete/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 보고서는 E-class로 따로 제출
+results/report/

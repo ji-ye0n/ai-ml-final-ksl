@@ -1,0 +1,33 @@
+클립 50 | 조각 (245, 30, 225) | 클래스별 조각 {'again': 32, 'dontknow': 44, 'goodwork': 42, 'know': 58, 'slow': 69}
+Class weights: {'again': 1.531, 'dontknow': 1.114, 'goodwork': 1.167, 'know': 0.845, 'slow': 0.71}
+Epoch 01/30 | Train Loss: 1.5587 | Train Acc: 0.306
+Epoch 02/30 | Train Loss: 1.2223 | Train Acc: 0.820
+Epoch 03/30 | Train Loss: 0.8592 | Train Acc: 0.731
+Epoch 04/30 | Train Loss: 0.6074 | Train Acc: 0.829
+Epoch 05/30 | Train Loss: 0.4203 | Train Acc: 0.910
+Epoch 06/30 | Train Loss: 0.3117 | Train Acc: 0.922
+Epoch 07/30 | Train Loss: 0.2178 | Train Acc: 0.976
+Epoch 08/30 | Train Loss: 0.1703 | Train Acc: 0.971
+Epoch 09/30 | Train Loss: 0.1212 | Train Acc: 0.992
+Epoch 10/30 | Train Loss: 0.1059 | Train Acc: 0.992
+Epoch 11/30 | Train Loss: 0.0648 | Train Acc: 0.996
+Epoch 12/30 | Train Loss: 0.0536 | Train Acc: 1.000
+Epoch 13/30 | Train Loss: 0.0383 | Train Acc: 1.000
+Epoch 14/30 | Train Loss: 0.0328 | Train Acc: 1.000
+Epoch 15/30 | Train Loss: 0.0242 | Train Acc: 1.000
+Epoch 16/30 | Train Loss: 0.0258 | Train Acc: 1.000
+Epoch 17/30 | Train Loss: 0.0186 | Train Acc: 1.000
+Epoch 18/30 | Train Loss: 0.0158 | Train Acc: 1.000
+Epoch 19/30 | Train Loss: 0.0130 | Train Acc: 1.000
+Epoch 20/30 | Train Loss: 0.0121 | Train Acc: 1.000
+Epoch 21/30 | Train Loss: 0.0111 | Train Acc: 1.000
+Epoch 22/30 | Train Loss: 0.0090 | Train Acc: 1.000
+Epoch 23/30 | Train Loss: 0.0083 | Train Acc: 1.000
+Epoch 24/30 | Train Loss: 0.0067 | Train Acc: 1.000
+Epoch 25/30 | Train Loss: 0.0065 | Train Acc: 1.000
+Epoch 26/30 | Train Loss: 0.0062 | Train Acc: 1.000
+Epoch 27/30 | Train Loss: 0.0053 | Train Acc: 1.000
+Epoch 28/30 | Train Loss: 0.0048 | Train Acc: 1.000
+Epoch 29/30 | Train Loss: 0.0043 | Train Acc: 1.000
+Epoch 30/30 | Train Loss: 0.0045 | Train Acc: 1.000
+저장: /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/checkpoints/final_mlp.pth /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/checkpoints/final_config.json

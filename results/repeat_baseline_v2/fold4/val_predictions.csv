@@ -1,0 +1,17 @@
+﻿window,file,true,pred,correct,confidence
+0,again_05,again,dontknow,0,0.411
+1,dontknow_09,dontknow,slow,0,0.467
+2,dontknow_10,dontknow,know,0,0.646
+3,dontknow_10,dontknow,know,0,0.548
+4,dontknow_10,dontknow,know,0,0.727
+5,goodwork_06,goodwork,goodwork,1,0.458
+6,goodwork_08,goodwork,goodwork,1,0.491
+7,goodwork_08,goodwork,goodwork,1,0.503
+8,goodwork_08,goodwork,goodwork,1,0.508
+9,know_07,know,know,1,0.703
+10,know_08,know,know,1,0.476
+11,know_08,know,know,1,0.438
+12,slow_10,slow,slow,1,0.371
+13,slow_10,slow,slow,1,0.402
+14,slow_15,slow,slow,1,0.497
+15,slow_15,slow,goodwork,0,0.487

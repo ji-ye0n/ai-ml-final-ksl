@@ -1,0 +1,23 @@
+[1/21] zzv8_qZwNK4 천천히 → exists - 29.97fps 1280x720 
+[2/21] VXJESk05NqI 천천히 → exists - 29.97fps 1280x720 
+[3/21] qs2Yyfro9j4 천천히 → exists - 29.97fps 1280x720 
+[4/21] M6_3Zde6q_M 천천히 → exists - 59.94fps 1280x720 
+[5/21] or-JqIWE_Sw 다시 → exists - 29.97fps 360x640 
+[6/21] ruvaEdxKddc 다시 → exists - 30.0fps 480x600 
+[7/21] 6yLIBTvW5U4 다시 → exists - 30.0fps 360x640 
+[8/21] -4gCf0HZhpM 수고하다 → exists - 30.0fps 360x640 
+[9/21] K6Cu0e_T1D8 수고하다 → exists - 29.97fps 1280x720 
+[10/21] LmWUnHqhCOM 수고하다 → exists - 30.0fps 1280x720 
+[11/21] U6OWgHnbJPQ 알다 → exists - 30.0fps 360x640 
+[12/21] -WzkzK7jA_Q 알다 → exists - 30.0fps 480x600 
+[13/21] MwSK5c3n4kA 알다 → exists - 59.94fps 1280x720 
+[14/21] s4RomSREq70 다시 → exists - 29.97fps 1280x720 
+[15/21] IZuSuqrf6BA 다시 → exists - 29.97fps 1280x720 
+[16/21] m-KjWqb5DhE 천천히 → ok yt-dlp 30.0fps 480x640 
+[17/21] k7ZTrUyn8q0 천천히 → ok yt-dlp 30.0fps 480x640 
+[18/21] xIgkkXAgZqI 천천히 → ok yt-dlp 30.0fps 480x640 
+[19/21] qOi-Fy0R6NU 천천히 → ok yt-dlp 30.0fps 360x640 
+[20/21] qqo5RavbvUM 천천히 → ok yt-dlp 59.94fps 1280x720 
+[21/21] t3R1yQCuAck 천천히 → ok yt-dlp 59.94fps 1280x720 
+
+완료: 21/21개 영상 확보 → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/download_log_add.csv

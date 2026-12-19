@@ -1,0 +1,137 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 50508 (\N{HANGUL SYLLABLE AL}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 45796 (\N{HANGUL SYLLABLE DA}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 49688 (\N{HANGUL SYLLABLE SU}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 44256 (\N{HANGUL SYLLABLE GO}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 54616 (\N{HANGUL SYLLABLE HA}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 49884 (\N{HANGUL SYLLABLE SI}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 52380 (\N{HANGUL SYLLABLE CEON}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 55176 (\N{HANGUL SYLLABLE HI}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 47784 (\N{HANGUL SYLLABLE MO}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+/Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/scripts/p4_0_split_sequences.py:107: UserWarning: Glyph 47476 (\N{HANGUL SYLLABLE REU}) missing from font(s) DejaVu Sans.
+  plt.tight_layout(); plt.savefig(SEQ_DIR / person / f"{src.stem}_split.png"); plt.close("all")
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_sequences/_work/friend2_mirror/IMG_8097.npz
+  friend2_mirror/IMG_8097.mov → 알다_1.mp4: 수어 0.07~2.17s (자른 범위 0.00~2.67s)
+  friend2_mirror/IMG_8097.mov → 수고하다_1.mp4: 수어 3.20~4.67s (자른 범위 2.70~5.17s)
+  friend2_mirror/IMG_8097.mov → 다시_1.mp4: 수어 5.87~7.30s (자른 범위 5.37~7.80s)
+  friend2_mirror/IMG_8097.mov → 천천히_1.mp4: 수어 8.37~10.77s (자른 범위 7.87~11.20s)
+  friend2_mirror/IMG_8097.mov → 모르다_1.mp4: 수어 11.67~13.87s (자른 범위 11.20~14.10s)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_sequences/_work/friend2_mirror/friend2_seq1.npz
+  friend2_mirror/friend2_seq1.mp4 → 다시_2.mp4: 수어 0.93~2.43s (자른 범위 0.43~2.73s)
+  friend2_mirror/friend2_seq1.mp4 → 모르다_2.mp4: 수어 3.07~5.30s (자른 범위 2.73~5.63s)
+  friend2_mirror/friend2_seq1.mp4 → 알다_2.mp4: 수어 5.97~8.40s (자른 범위 5.63~8.70s)
+  friend2_mirror/friend2_seq1.mp4 → 천천히_2.mp4: 수어 9.00~10.83s (자른 범위 8.70~11.13s)
+  friend2_mirror/friend2_seq1.mp4 → 수고하다_2.mp4: 수어 11.47~12.73s (자른 범위 11.13~13.23s)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_sequences/_work/friend_mirror/friend_seq1.npz
+  friend_mirror/friend_seq1.mp4 → 다시_1.mp4: 수어 0.40~2.33s (자른 범위 0.00~2.83s)
+  friend_mirror/friend_seq1.mp4 → 모르다_1.mp4: 수어 3.33~5.63s (자른 범위 2.83~6.13s)
+  friend_mirror/friend_seq1.mp4 → 알다_1.mp4: 수어 7.10~9.37s (자른 범위 6.60~9.87s)
+  friend_mirror/friend_seq1.mp4 → 천천히_1.mp4: 수어 10.57~12.67s (자른 범위 10.07~13.17s)
+  friend_mirror/friend_seq1.mp4 → 수고하다_1.mp4: 수어 13.83~16.23s (자른 범위 13.33~16.73s)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_sequences/_work/jiyeon_mirror/IMG_8093.npz
+  jiyeon_mirror/IMG_8093.mov → 다시_1.mp4: 수어 0.27~1.40s (자른 범위 0.00~1.90s)
+  jiyeon_mirror/IMG_8093.mov → 모르다_1.mp4: 수어 2.53~4.03s (자른 범위 2.03~4.53s)
+  jiyeon_mirror/IMG_8093.mov → 알다_1.mp4: 수어 5.47~7.10s (자른 범위 4.97~7.43s)
+  jiyeon_mirror/IMG_8093.mov → 천천히_1.mp4: 수어 7.80~11.07s (자른 범위 7.43~11.40s)
+  jiyeon_mirror/IMG_8093.mov → 수고하다_1.mp4: 수어 11.77~13.50s (자른 범위 11.40~13.83s)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_sequences/_work/jiyeon_mirror/IMG_8095.npz
+  jiyeon_mirror/IMG_8095.mov → 모르다_2.mp4: 수어 0.50~2.03s (자른 범위 0.00~2.37s)
+  jiyeon_mirror/IMG_8095.mov → 천천히_2.mp4: 수어 2.73~4.53s (자른 범위 2.37~5.00s)
+  jiyeon_mirror/IMG_8095.mov → 다시_2.mp4: 수어 5.47~6.63s (자른 범위 5.00~7.13s)
+  jiyeon_mirror/IMG_8095.mov → 수고하다_2.mp4: 수어 7.67~8.93s (자른 범위 7.17~9.43s)
+  jiyeon_mirror/IMG_8095.mov → 알다_2.mp4: 수어 10.03~11.97s (자른 범위 9.53~12.30s)
+
+분할 완료: 클립 25개 → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_videos
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend/다시_1.npz
+[1/25] friend/다시_1: 정답 again → 예측 again O (조각 1: again)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend/모르다_1.npz
+[2/25] friend/모르다_1: 정답 dontknow → 예측 dontknow O (조각 2: dontknow dontknow)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend/수고하다_1.npz
+[3/25] friend/수고하다_1: 정답 goodwork → 예측 goodwork O (조각 3: goodwork goodwork goodwork)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend/알다_1.npz
+[4/25] friend/알다_1: 정답 know → 예측 again X (조각 3: again again know)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend/천천히_1.npz
+[5/25] friend/천천히_1: 정답 slow → 예측 slow O (조각 2: slow slow)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/다시_1.npz
+[6/25] friend2/다시_1: 정답 again → 예측 again O (조각 1: again)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/다시_2.npz
+[7/25] friend2/다시_2: 정답 again → 예측 again O (조각 1: again)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/모르다_1.npz
+[8/25] friend2/모르다_1: 정답 dontknow → 예측 dontknow O (조각 2: dontknow dontknow)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/모르다_2.npz
+[9/25] friend2/모르다_2: 정답 dontknow → 예측 dontknow O (조각 2: dontknow dontknow)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/수고하다_1.npz
+[10/25] friend2/수고하다_1: 정답 goodwork → 예측 goodwork O (조각 1: goodwork)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/수고하다_2.npz
+[11/25] friend2/수고하다_2: 정답 goodwork → 예측 goodwork O (조각 1: goodwork)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/알다_1.npz
+[12/25] friend2/알다_1: 정답 know → 예측 know O (조각 2: know know)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/알다_2.npz
+[13/25] friend2/알다_2: 정답 know → 예측 know O (조각 3: know know know)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/천천히_1.npz
+[14/25] friend2/천천히_1: 정답 slow → 예측 slow O (조각 2: goodwork slow)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/friend2/천천히_2.npz
+[15/25] friend2/천천히_2: 정답 slow → 예측 slow O (조각 1: slow)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/다시_1.npz
+[16/25] jiyeon/다시_1: 정답 again → 예측 again O (조각 1: again)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/다시_2.npz
+[17/25] jiyeon/다시_2: 정답 again → 예측 again O (조각 1: again)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/모르다_1.npz
+[18/25] jiyeon/모르다_1: 정답 dontknow → 예측 dontknow O (조각 1: dontknow)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/모르다_2.npz
+[19/25] jiyeon/모르다_2: 정답 dontknow → 예측 dontknow O (조각 1: dontknow)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/수고하다_1.npz
+[20/25] jiyeon/수고하다_1: 정답 goodwork → 예측 goodwork O (조각 1: goodwork)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/수고하다_2.npz
+[21/25] jiyeon/수고하다_2: 정답 goodwork → 예측 goodwork O (조각 1: goodwork)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/알다_1.npz
+[22/25] jiyeon/알다_1: 정답 know → 예측 know O (조각 1: know)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/알다_2.npz
+[23/25] jiyeon/알다_2: 정답 know → 예측 know O (조각 2: know know)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/천천히_1.npz
+[24/25] jiyeon/천천히_1: 정답 slow → 예측 slow O (조각 4: slow slow slow slow)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/test_keypoints/jiyeon/천천히_2.npz
+[25/25] jiyeon/천천히_2: 정답 slow → 예측 slow O (조각 1: slow)
+
+================ 테스트 결과 ================
+friend: 영상 4/5 (0.800) | 조각 9/11
+ALL: 영상 24/25 (0.960) | 조각 38/41
+friend2: 영상 10/10 (1.000) | 조각 15/16
+jiyeon: 영상 10/10 (1.000) | 조각 14/14
+→ /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/results/test
+  friend/다시_1 (84프레임)
+  friend/모르다_1 (99프레임)
+  friend/수고하다_1 (102프레임)
+  friend/알다_1 (98프레임)
+  friend/천천히_1 (93프레임)
+  friend2/다시_1 (72프레임)
+  friend2/다시_2 (69프레임)
+  friend2/모르다_1 (87프레임)
+  friend2/모르다_2 (87프레임)
+  friend2/수고하다_1 (74프레임)
+  friend2/수고하다_2 (63프레임)
+  friend2/알다_1 (80프레임)
+  friend2/알다_2 (92프레임)
+  friend2/천천히_1 (99프레임)
+  friend2/천천히_2 (72프레임)
+  jiyeon/다시_1 (57프레임)
+  jiyeon/다시_2 (63프레임)
+  jiyeon/모르다_1 (75프레임)
+  jiyeon/모르다_2 (71프레임)
+  jiyeon/수고하다_1 (72프레임)
+  jiyeon/수고하다_2 (68프레임)
+  jiyeon/알다_1 (74프레임)
+  jiyeon/알다_2 (83프레임)
+  jiyeon/천천히_1 (119프레임)
+  jiyeon/천천히_2 (78프레임)
+→ /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/results/demo/demo.mp4 (한글 폰트 사용)

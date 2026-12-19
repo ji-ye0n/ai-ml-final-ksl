@@ -1,0 +1,51 @@
+﻿file,fold,signer,true,n_windows,n_correct,acc,wrong_as
+again_01,1,주넌쌤의 수어놀이터,again,1,0,0.0,know
+again_07,5,시인을 위한 한국어-수어 사전,again,1,0,0.0,goodwork
+again_08,3,마블 타임즈,again,1,0,0.0,know
+dontknow_11,5,수어로 보는 대한민국정부,dontknow,3,0,0.0,again know know
+goodwork_12,2,나인커뮤니케이션,goodwork,1,0,0.0,slow
+goodwork_05,5,수어로 보는 대한민국정부,goodwork,5,2,0.4,know know know
+again_09,1,주넌쌤의 수어놀이터,again,2,1,0.5,know
+again_10,1,한국수어 초급4강,again,4,2,0.5,dontknow dontknow
+dontknow_09,4,큰손요정,dontknow,2,1,0.5,slow
+slow_15,4,수어 구쌤,slow,4,2,0.5,know know
+know_05,5,충북시청자미디어센터,know,5,3,0.6,slow slow
+again_03,2,SignWiki_blinds,again,4,3,0.75,dontknow
+slow_01,1,주넌쌤의 수어놀이터,slow,6,5,0.833,goodwork
+dontknow_05,5,충북시청자미디어센터,dontknow,7,6,0.857,know
+again_02,2,Human Korean,again,2,2,1.0,
+again_05,4,더드림수화,again,1,1,1.0,
+again_06,3,맑은공명,again,3,3,1.0,
+again_11,5,SignWiki_bookshelf,again,1,1,1.0,
+dontknow_01,1,주넌쌤의 수어놀이터,dontknow,3,3,1.0,
+dontknow_02,2,Human Korean,dontknow,1,1,1.0,
+dontknow_03,3,손사탕,dontknow,2,2,1.0,
+dontknow_04,2,대전광역시립손소리복지관,dontknow,3,3,1.0,
+dontknow_07,3,맑은공명,dontknow,1,1,1.0,
+dontknow_08,1,SignWiki_green,dontknow,1,1,1.0,
+dontknow_10,4,다정다감 서귀포,dontknow,3,3,1.0,
+goodwork_01,1,주넌쌤의 수어놀이터,goodwork,3,3,1.0,
+goodwork_02,1,유손생,goodwork,1,1,1.0,
+goodwork_06,4,다정다감 서귀포,goodwork,1,1,1.0,
+goodwork_08,4,큰손요정,goodwork,3,3,1.0,
+goodwork_09,3,맑은공명,goodwork,2,2,1.0,
+goodwork_10,2,전 국민 수어배우기 프로젝트,goodwork,1,1,1.0,
+goodwork_11,3,제주시,goodwork,5,5,1.0,
+goodwork_13,5,날마다 배우는 수어,goodwork,3,3,1.0,
+know_01,1,주넌쌤의 수어놀이터,know,2,2,1.0,
+know_02,2,Human Korean,know,1,1,1.0,
+know_03,3,손사탕,know,3,3,1.0,
+know_04,2,대전광역시립손소리복지관,know,3,3,1.0,
+know_06,3,맑은공명,know,3,3,1.0,
+know_07,4,큰손요정,know,3,3,1.0,
+know_08,4,다정다감 서귀포,know,2,2,1.0,
+know_09,5,수어로 보는 대한민국정부,know,2,2,1.0,
+know_10,1,한국수어 초급4강,know,5,5,1.0,
+slow_02,5,SignWiki_bookshelf,slow,5,5,1.0,
+slow_03,2,Human Korean,slow,3,3,1.0,
+slow_05,3,국립특수교육원,slow,2,2,1.0,
+slow_06,3,경상남도장애인종합복지관,slow,5,5,1.0,
+slow_07,5,유토순,slow,2,2,1.0,
+slow_08,1,제주도농아복지관,slow,6,6,1.0,
+slow_10,4,더드림수화,slow,2,2,1.0,
+slow_19,2,국립국어원 한국수어사전,slow,3,3,1.0,

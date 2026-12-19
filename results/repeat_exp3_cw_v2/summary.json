@@ -1,0 +1,32 @@
+{
+  "K": 5,
+  "tag": "exp3_cw_v2",
+  "features": "pose_hands",
+  "train_stride": 5,
+  "class_weight": true,
+  "input_shape": [
+    30,
+    225
+  ],
+  "best_val_acc_mean": 0.9043,
+  "best_val_acc_std": 0.101,
+  "last_val_acc_mean": 0.8772,
+  "last_val_acc_std": 0.0786,
+  "val_windows_correct_by_clip_length": {
+    "1window_clips": [
+      18,
+      22
+    ],
+    "multiwindow_clips": [
+      77,
+      82
+    ]
+  },
+  "per_class_recall_summed_cm": {
+    "again": 0.8125,
+    "dontknow": 0.8,
+    "goodwork": 1.0,
+    "know": 0.9565,
+    "slow": 0.963
+  }
+}

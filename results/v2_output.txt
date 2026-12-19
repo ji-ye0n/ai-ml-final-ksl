@@ -1,0 +1,900 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_01.npz
+[1/50] again_01: 36/36 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_02.npz
+[2/50] again_02: 48/48 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_03.npz
+[3/50] again_03: 78/78 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_05.npz
+[4/50] again_05: 32/32 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_06.npz
+[5/50] again_06: 36/36 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_07.npz
+[6/50] again_07: 36/36 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_08.npz
+[7/50] again_08: 36/36 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_09.npz
+[8/50] again_09: 48/48 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_10.npz
+[9/50] again_10: 49/49 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/again/again_11.npz
+[10/50] again_11: 30/30 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_01.npz
+[11/50] dontknow_01: 60/60 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_02.npz
+[12/50] dontknow_02: 35/35 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_03.npz
+[13/50] dontknow_03: 45/45 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_04.npz
+[14/50] dontknow_04: 60/60 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_05.npz
+[15/50] dontknow_05: 77/77 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_07.npz
+[16/50] dontknow_07: 36/36 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_08.npz
+[17/50] dontknow_08: 36/36 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_09.npz
+[18/50] dontknow_09: 32/36 프레임 검출 (89%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_10.npz
+[19/50] dontknow_10: 60/60 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/dontknow/dontknow_11.npz
+[20/50] dontknow_11: 39/39 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_01.npz
+[21/50] goodwork_01: 39/39 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_02.npz
+[22/50] goodwork_02: 42/42 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_05.npz
+[23/50] goodwork_05: 41/41 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_06.npz
+[24/50] goodwork_06: 36/36 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_08.npz
+[25/50] goodwork_08: 60/60 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_09.npz
+[26/50] goodwork_09: 34/34 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_10.npz
+[27/50] goodwork_10: 35/35 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_11.npz
+[28/50] goodwork_11: 90/90 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_12.npz
+[29/50] goodwork_12: 36/36 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/goodwork/goodwork_13.npz
+[30/50] goodwork_13: 60/60 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_01.npz
+[31/50] know_01: 59/60 프레임 검출 (98%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_02.npz
+[32/50] know_02: 39/39 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_03.npz
+[33/50] know_03: 60/60 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_04.npz
+[34/50] know_04: 45/45 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_05.npz
+[35/50] know_05: 76/76 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_06.npz
+[36/50] know_06: 46/46 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_07.npz
+[37/50] know_07: 42/42 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_08.npz
+[38/50] know_08: 57/57 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_09.npz
+[39/50] know_09: 35/35 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/know/know_10.npz
+[40/50] know_10: 96/96 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_01.npz
+[41/50] slow_01: 84/84 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_02.npz
+[42/50] slow_02: 67/67 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_03.npz
+[43/50] slow_03: 59/59 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_05.npz
+[44/50] slow_05: 35/35 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_06.npz
+[45/50] slow_06: 90/90 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_07.npz
+[46/50] slow_07: 48/48 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_08.npz
+[47/50] slow_08: 63/63 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_10.npz
+[48/50] slow_10: 59/59 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_15.npz
+[49/50] slow_15: 50/50 프레임 검출 (100%)
+📌 Saved 3D keypoints → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/raw_keypoints/slow/slow_19.npz
+[50/50] slow_19: 63/63 프레임 검출 (100%)
+
+완료: 50개 → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/p1_detect_log.csv
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+[1/50] again_01: 손 하나 이상 100% | Right라벨 100% Left라벨 83%
+[2/50] again_02: 손 하나 이상 98% | Right라벨 98% Left라벨 79%
+[3/50] again_03: 손 하나 이상 99% | Right라벨 72% Left라벨 99%
+[4/50] again_05: 손 하나 이상 97% | Right라벨 97% Left라벨 59%
+[5/50] again_06: 손 하나 이상 100% | Right라벨 100% Left라벨 86%
+[6/50] again_07: 손 하나 이상 97% | Right라벨 97% Left라벨 92%
+[7/50] again_08: 손 하나 이상 92% | Right라벨 17% Left라벨 86%
+[8/50] again_09: 손 하나 이상 98% | Right라벨 98% Left라벨 58%
+[9/50] again_10: 손 하나 이상 98% | Right라벨 0% Left라벨 98%
+[10/50] again_11: 손 하나 이상 100% | Right라벨 90% Left라벨 93%
+[11/50] dontknow_01: 손 하나 이상 98% | Right라벨 98% Left라벨 98%
+[12/50] dontknow_02: 손 하나 이상 97% | Right라벨 0% Left라벨 97%
+[13/50] dontknow_03: 손 하나 이상 98% | Right라벨 0% Left라벨 98%
+[14/50] dontknow_04: 손 하나 이상 97% | Right라벨 0% Left라벨 97%
+[15/50] dontknow_05: 손 하나 이상 100% | Right라벨 100% Left라벨 100%
+[16/50] dontknow_07: 손 하나 이상 97% | Right라벨 97% Left라벨 97%
+[17/50] dontknow_08: 손 하나 이상 97% | Right라벨 0% Left라벨 97%
+[18/50] dontknow_09: 손 하나 이상 86% | Right라벨 0% Left라벨 86%
+[19/50] dontknow_10: 손 하나 이상 100% | Right라벨 100% Left라벨 100%
+[20/50] dontknow_11: 손 하나 이상 97% | Right라벨 97% Left라벨 90%
+[21/50] goodwork_01: 손 하나 이상 97% | Right라벨 97% Left라벨 95%
+[22/50] goodwork_02: 손 하나 이상 98% | Right라벨 98% Left라벨 98%
+[23/50] goodwork_05: 손 하나 이상 95% | Right라벨 88% Left라벨 90%
+[24/50] goodwork_06: 손 하나 이상 97% | Right라벨 97% Left라벨 94%
+[25/50] goodwork_08: 손 하나 이상 98% | Right라벨 98% Left라벨 55%
+[26/50] goodwork_09: 손 하나 이상 97% | Right라벨 82% Left라벨 97%
+[27/50] goodwork_10: 손 하나 이상 97% | Right라벨 0% Left라벨 97%
+[28/50] goodwork_11: 손 하나 이상 100% | Right라벨 100% Left라벨 100%
+[29/50] goodwork_12: 손 하나 이상 94% | Right라벨 92% Left라벨 53%
+[30/50] goodwork_13: 손 하나 이상 100% | Right라벨 100% Left라벨 100%
+[31/50] know_01: 손 하나 이상 98% | Right라벨 98% Left라벨 98%
+[32/50] know_02: 손 하나 이상 97% | Right라벨 97% Left라벨 90%
+[33/50] know_03: 손 하나 이상 93% | Right라벨 5% Left라벨 90%
+[34/50] know_04: 손 하나 이상 100% | Right라벨 0% Left라벨 100%
+[35/50] know_05: 손 하나 이상 99% | Right라벨 99% Left라벨 97%
+[36/50] know_06: 손 하나 이상 98% | Right라벨 98% Left라벨 98%
+[37/50] know_07: 손 하나 이상 98% | Right라벨 0% Left라벨 98%
+[38/50] know_08: 손 하나 이상 100% | Right라벨 100% Left라벨 98%
+[39/50] know_09: 손 하나 이상 100% | Right라벨 0% Left라벨 100%
+[40/50] know_10: 손 하나 이상 90% | Right라벨 3% Left라벨 86%
+[41/50] slow_01: 손 하나 이상 100% | Right라벨 67% Left라벨 92%
+[42/50] slow_02: 손 하나 이상 100% | Right라벨 91% Left라벨 57%
+[43/50] slow_03: 손 하나 이상 100% | Right라벨 86% Left라벨 46%
+[44/50] slow_05: 손 하나 이상 97% | Right라벨 94% Left라벨 97%
+[45/50] slow_06: 손 하나 이상 99% | Right라벨 30% Left라벨 99%
+[46/50] slow_07: 손 하나 이상 94% | Right라벨 54% Left라벨 54%
+[47/50] slow_08: 손 하나 이상 97% | Right라벨 57% Left라벨 89%
+[48/50] slow_10: 손 하나 이상 98% | Right라벨 56% Left라벨 75%
+[49/50] slow_15: 손 하나 이상 100% | Right라벨 100% Left라벨 52%
+[50/50] slow_19: 손 하나 이상 94% | Right라벨 83% Left라벨 90%
+
+완료: 50개 → /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/data/p1_3_hands_log.csv
+Val 수행자: ['SignWiki_green', '유손생', '제주도농아복지관', '주넌쌤의 수어놀이터', '한국수어 초급4강']
+
+Class: again
+  Train videos: 7
+  Val videos:   3
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (79, 30, 99)
+y_train: (79,)
+X_val:   (25, 30, 99)
+y_val:   (25,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+Val 수행자: ['Human Korean', 'SignWiki_blinds', '국립국어원 한국수어사전', '나인커뮤니케이션', '대전광역시립손소리복지관', '전 국민 수어배우기 프로젝트']
+
+Class: again
+  Train videos: 8
+  Val videos:   2
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (84, 30, 99)
+y_train: (84,)
+X_val:   (20, 30, 99)
+y_val:   (20,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+Val 수행자: ['경상남도장애인종합복지관', '국립특수교육원', '마블 타임즈', '맑은공명', '손사탕', '제주시']
+
+Class: again
+  Train videos: 8
+  Val videos:   2
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (82, 30, 99)
+y_train: (82,)
+X_val:   (22, 30, 99)
+y_val:   (22,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+Val 수행자: ['다정다감 서귀포', '더드림수화', '수어 구쌤', '큰손요정']
+
+Class: again
+  Train videos: 9
+  Val videos:   1
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (88, 30, 99)
+y_train: (88,)
+X_val:   (16, 30, 99)
+y_val:   (16,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+Val 수행자: ['SignWiki_bookshelf', '날마다 배우는 수어', '수어로 보는 대한민국정부', '시인을 위한 한국어-수어 사전', '유토순', '충북시청자미디어센터']
+
+Class: again
+  Train videos: 8
+  Val videos:   2
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (83, 30, 99)
+y_train: (83,)
+X_val:   (21, 30, 99)
+y_val:   (21,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+
+===== [1/5] fold=1 val 수행자: ['SignWiki_green', '유손생', '제주도농아복지관', '주넌쌤의 수어놀이터', '한국수어 초급4강'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (79, 30, 99) | val (25, 30, 99)
+Epoch 01/30 | Train Loss: 1.6292 | Train Acc: 0.215 | Val Loss: 1.6219 | Val Acc: 0.280
+Epoch 02/30 | Train Loss: 1.5256 | Train Acc: 0.329 | Val Loss: 1.5381 | Val Acc: 0.440
+Epoch 03/30 | Train Loss: 1.4603 | Train Acc: 0.481 | Val Loss: 1.5047 | Val Acc: 0.560
+Epoch 04/30 | Train Loss: 1.3715 | Train Acc: 0.380 | Val Loss: 1.4485 | Val Acc: 0.320
+Epoch 05/30 | Train Loss: 1.2758 | Train Acc: 0.456 | Val Loss: 1.4121 | Val Acc: 0.400
+Epoch 06/30 | Train Loss: 1.1704 | Train Acc: 0.519 | Val Loss: 1.3309 | Val Acc: 0.600
+Epoch 07/30 | Train Loss: 1.0894 | Train Acc: 0.595 | Val Loss: 1.2323 | Val Acc: 0.480
+Epoch 08/30 | Train Loss: 0.9939 | Train Acc: 0.595 | Val Loss: 1.2322 | Val Acc: 0.520
+Epoch 09/30 | Train Loss: 0.9208 | Train Acc: 0.658 | Val Loss: 1.1538 | Val Acc: 0.640
+Epoch 10/30 | Train Loss: 0.8484 | Train Acc: 0.722 | Val Loss: 1.0460 | Val Acc: 0.680
+Epoch 11/30 | Train Loss: 0.8126 | Train Acc: 0.709 | Val Loss: 0.9867 | Val Acc: 0.680
+Epoch 12/30 | Train Loss: 0.7262 | Train Acc: 0.785 | Val Loss: 1.0558 | Val Acc: 0.600
+Epoch 13/30 | Train Loss: 0.6753 | Train Acc: 0.810 | Val Loss: 0.9528 | Val Acc: 0.720
+Epoch 14/30 | Train Loss: 0.6385 | Train Acc: 0.823 | Val Loss: 0.9422 | Val Acc: 0.720
+Epoch 15/30 | Train Loss: 0.5857 | Train Acc: 0.823 | Val Loss: 0.9133 | Val Acc: 0.720
+Epoch 16/30 | Train Loss: 0.5452 | Train Acc: 0.886 | Val Loss: 0.8942 | Val Acc: 0.720
+Epoch 17/30 | Train Loss: 0.5084 | Train Acc: 0.886 | Val Loss: 0.9440 | Val Acc: 0.760
+Epoch 18/30 | Train Loss: 0.4804 | Train Acc: 0.873 | Val Loss: 0.8724 | Val Acc: 0.640
+Epoch 19/30 | Train Loss: 0.4642 | Train Acc: 0.848 | Val Loss: 0.8075 | Val Acc: 0.680
+Epoch 20/30 | Train Loss: 0.4048 | Train Acc: 0.899 | Val Loss: 0.9029 | Val Acc: 0.800
+Epoch 21/30 | Train Loss: 0.3847 | Train Acc: 0.873 | Val Loss: 0.8390 | Val Acc: 0.800
+Epoch 22/30 | Train Loss: 0.3690 | Train Acc: 0.911 | Val Loss: 0.7162 | Val Acc: 0.720
+Epoch 23/30 | Train Loss: 0.3360 | Train Acc: 0.937 | Val Loss: 0.8259 | Val Acc: 0.760
+Epoch 24/30 | Train Loss: 0.3439 | Train Acc: 0.911 | Val Loss: 0.8644 | Val Acc: 0.800
+Epoch 25/30 | Train Loss: 0.3332 | Train Acc: 0.911 | Val Loss: 0.6953 | Val Acc: 0.640
+Epoch 26/30 | Train Loss: 0.2875 | Train Acc: 0.937 | Val Loss: 0.7958 | Val Acc: 0.720
+Epoch 27/30 | Train Loss: 0.2662 | Train Acc: 0.924 | Val Loss: 0.8280 | Val Acc: 0.800
+Epoch 28/30 | Train Loss: 0.2428 | Train Acc: 0.949 | Val Loss: 0.7604 | Val Acc: 0.760
+Epoch 29/30 | Train Loss: 0.2377 | Train Acc: 0.949 | Val Loss: 0.6438 | Val Acc: 0.720
+Epoch 30/30 | Train Loss: 0.2323 | Train Acc: 0.937 | Val Loss: 0.8469 | Val Acc: 0.760
+
+Training completed.
+Best validation accuracy: 0.800
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[0 2 0 3 0]
+ [0 4 0 0 0]
+ [0 0 2 0 0]
+ [0 0 0 7 0]
+ [0 0 0 0 7]]
+
+===== [2/5] fold=2 val 수행자: ['Human Korean', 'SignWiki_blinds', '국립국어원 한국수어사전', '나인커뮤니케이션', '대전광역시립손소리복지관', '전 국민 수어배우기 프로젝트'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (84, 30, 99) | val (20, 30, 99)
+Epoch 01/30 | Train Loss: 1.6042 | Train Acc: 0.238 | Val Loss: 1.7098 | Val Acc: 0.250
+Epoch 02/30 | Train Loss: 1.5668 | Train Acc: 0.321 | Val Loss: 1.6093 | Val Acc: 0.350
+Epoch 03/30 | Train Loss: 1.4517 | Train Acc: 0.393 | Val Loss: 1.4513 | Val Acc: 0.400
+Epoch 04/30 | Train Loss: 1.3902 | Train Acc: 0.369 | Val Loss: 1.4012 | Val Acc: 0.400
+Epoch 05/30 | Train Loss: 1.3133 | Train Acc: 0.452 | Val Loss: 1.3462 | Val Acc: 0.600
+Epoch 06/30 | Train Loss: 1.2351 | Train Acc: 0.548 | Val Loss: 1.2265 | Val Acc: 0.600
+Epoch 07/30 | Train Loss: 1.1482 | Train Acc: 0.548 | Val Loss: 1.1450 | Val Acc: 0.600
+Epoch 08/30 | Train Loss: 1.0541 | Train Acc: 0.631 | Val Loss: 1.1349 | Val Acc: 0.550
+Epoch 09/30 | Train Loss: 0.9699 | Train Acc: 0.714 | Val Loss: 1.0956 | Val Acc: 0.550
+Epoch 10/30 | Train Loss: 0.8864 | Train Acc: 0.726 | Val Loss: 1.0545 | Val Acc: 0.600
+Epoch 11/30 | Train Loss: 0.8004 | Train Acc: 0.774 | Val Loss: 0.9787 | Val Acc: 0.600
+Epoch 12/30 | Train Loss: 0.7275 | Train Acc: 0.821 | Val Loss: 0.8867 | Val Acc: 0.600
+Epoch 13/30 | Train Loss: 0.6689 | Train Acc: 0.786 | Val Loss: 0.8843 | Val Acc: 0.600
+Epoch 14/30 | Train Loss: 0.6339 | Train Acc: 0.774 | Val Loss: 0.8252 | Val Acc: 0.600
+Epoch 15/30 | Train Loss: 0.5444 | Train Acc: 0.821 | Val Loss: 0.8127 | Val Acc: 0.600
+Epoch 16/30 | Train Loss: 0.5383 | Train Acc: 0.774 | Val Loss: 0.7635 | Val Acc: 0.600
+Epoch 17/30 | Train Loss: 0.5059 | Train Acc: 0.821 | Val Loss: 0.7454 | Val Acc: 0.650
+Epoch 18/30 | Train Loss: 0.4453 | Train Acc: 0.821 | Val Loss: 0.7089 | Val Acc: 0.600
+Epoch 19/30 | Train Loss: 0.4373 | Train Acc: 0.869 | Val Loss: 0.6928 | Val Acc: 0.800
+Epoch 20/30 | Train Loss: 0.3789 | Train Acc: 0.857 | Val Loss: 0.7682 | Val Acc: 0.550
+Epoch 21/30 | Train Loss: 0.3879 | Train Acc: 0.881 | Val Loss: 0.6726 | Val Acc: 0.700
+Epoch 22/30 | Train Loss: 0.3599 | Train Acc: 0.833 | Val Loss: 0.7072 | Val Acc: 0.600
+Epoch 23/30 | Train Loss: 0.3136 | Train Acc: 0.881 | Val Loss: 0.6523 | Val Acc: 0.800
+Epoch 24/30 | Train Loss: 0.2902 | Train Acc: 0.917 | Val Loss: 0.6291 | Val Acc: 0.800
+Epoch 25/30 | Train Loss: 0.2767 | Train Acc: 0.905 | Val Loss: 0.6226 | Val Acc: 0.750
+Epoch 26/30 | Train Loss: 0.3034 | Train Acc: 0.893 | Val Loss: 0.7415 | Val Acc: 0.700
+Epoch 27/30 | Train Loss: 0.3015 | Train Acc: 0.905 | Val Loss: 0.6414 | Val Acc: 0.750
+Epoch 28/30 | Train Loss: 0.2981 | Train Acc: 0.929 | Val Loss: 0.6189 | Val Acc: 0.750
+Epoch 29/30 | Train Loss: 0.2616 | Train Acc: 0.905 | Val Loss: 0.5441 | Val Acc: 0.750
+Epoch 30/30 | Train Loss: 0.2566 | Train Acc: 0.940 | Val Loss: 0.6251 | Val Acc: 0.800
+
+Training completed.
+Best validation accuracy: 0.800
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[3 1 0 2 0]
+ [0 4 0 0 0]
+ [0 0 1 0 1]
+ [0 0 0 3 0]
+ [0 0 0 0 5]]
+
+===== [3/5] fold=3 val 수행자: ['경상남도장애인종합복지관', '국립특수교육원', '마블 타임즈', '맑은공명', '손사탕', '제주시'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (82, 30, 99) | val (22, 30, 99)
+Epoch 01/30 | Train Loss: 1.6219 | Train Acc: 0.232 | Val Loss: 1.5706 | Val Acc: 0.273
+Epoch 02/30 | Train Loss: 1.5539 | Train Acc: 0.305 | Val Loss: 1.5353 | Val Acc: 0.409
+Epoch 03/30 | Train Loss: 1.5040 | Train Acc: 0.451 | Val Loss: 1.4649 | Val Acc: 0.273
+Epoch 04/30 | Train Loss: 1.4484 | Train Acc: 0.378 | Val Loss: 1.4685 | Val Acc: 0.364
+Epoch 05/30 | Train Loss: 1.4065 | Train Acc: 0.537 | Val Loss: 1.4344 | Val Acc: 0.591
+Epoch 06/30 | Train Loss: 1.3584 | Train Acc: 0.390 | Val Loss: 1.2696 | Val Acc: 0.409
+Epoch 07/30 | Train Loss: 1.2130 | Train Acc: 0.476 | Val Loss: 1.2662 | Val Acc: 0.591
+Epoch 08/30 | Train Loss: 1.1996 | Train Acc: 0.610 | Val Loss: 1.0946 | Val Acc: 0.727
+Epoch 09/30 | Train Loss: 1.0930 | Train Acc: 0.683 | Val Loss: 1.0847 | Val Acc: 0.636
+Epoch 10/30 | Train Loss: 1.0186 | Train Acc: 0.646 | Val Loss: 1.0850 | Val Acc: 0.636
+Epoch 11/30 | Train Loss: 0.9824 | Train Acc: 0.622 | Val Loss: 0.9848 | Val Acc: 0.500
+Epoch 12/30 | Train Loss: 0.9307 | Train Acc: 0.720 | Val Loss: 0.9882 | Val Acc: 0.591
+Epoch 13/30 | Train Loss: 0.8962 | Train Acc: 0.695 | Val Loss: 0.8326 | Val Acc: 0.818
+Epoch 14/30 | Train Loss: 0.8441 | Train Acc: 0.683 | Val Loss: 0.9410 | Val Acc: 0.500
+Epoch 15/30 | Train Loss: 0.8959 | Train Acc: 0.695 | Val Loss: 0.9523 | Val Acc: 0.545
+Epoch 16/30 | Train Loss: 0.8142 | Train Acc: 0.720 | Val Loss: 0.8049 | Val Acc: 0.500
+Epoch 17/30 | Train Loss: 0.7512 | Train Acc: 0.780 | Val Loss: 0.7310 | Val Acc: 0.818
+Epoch 18/30 | Train Loss: 0.7060 | Train Acc: 0.756 | Val Loss: 0.7450 | Val Acc: 0.636
+Epoch 19/30 | Train Loss: 0.7175 | Train Acc: 0.732 | Val Loss: 0.8207 | Val Acc: 0.591
+Epoch 20/30 | Train Loss: 0.6039 | Train Acc: 0.841 | Val Loss: 0.6581 | Val Acc: 0.773
+Epoch 21/30 | Train Loss: 0.7315 | Train Acc: 0.683 | Val Loss: 0.6867 | Val Acc: 0.727
+Epoch 22/30 | Train Loss: 0.5661 | Train Acc: 0.817 | Val Loss: 0.7745 | Val Acc: 0.591
+Epoch 23/30 | Train Loss: 0.6194 | Train Acc: 0.817 | Val Loss: 0.5847 | Val Acc: 0.818
+Epoch 24/30 | Train Loss: 0.6245 | Train Acc: 0.707 | Val Loss: 0.6295 | Val Acc: 0.682
+Epoch 25/30 | Train Loss: 0.5329 | Train Acc: 0.878 | Val Loss: 0.7671 | Val Acc: 0.636
+Epoch 26/30 | Train Loss: 0.5089 | Train Acc: 0.866 | Val Loss: 0.4999 | Val Acc: 0.773
+Epoch 27/30 | Train Loss: 0.4663 | Train Acc: 0.878 | Val Loss: 0.5977 | Val Acc: 0.773
+Epoch 28/30 | Train Loss: 0.4391 | Train Acc: 0.915 | Val Loss: 0.4625 | Val Acc: 0.818
+Epoch 29/30 | Train Loss: 0.4150 | Train Acc: 0.927 | Val Loss: 0.4929 | Val Acc: 0.864
+Epoch 30/30 | Train Loss: 0.3944 | Train Acc: 0.890 | Val Loss: 0.5868 | Val Acc: 0.773
+
+Training completed.
+Best validation accuracy: 0.864
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[0 1 0 1 0]
+ [0 3 0 0 0]
+ [0 0 5 0 1]
+ [0 0 0 5 0]
+ [0 0 0 0 6]]
+
+===== [4/5] fold=4 val 수행자: ['다정다감 서귀포', '더드림수화', '수어 구쌤', '큰손요정'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (88, 30, 99) | val (16, 30, 99)
+Epoch 01/30 | Train Loss: 1.6290 | Train Acc: 0.170 | Val Loss: 1.5734 | Val Acc: 0.188
+Epoch 02/30 | Train Loss: 1.5493 | Train Acc: 0.364 | Val Loss: 1.5397 | Val Acc: 0.312
+Epoch 03/30 | Train Loss: 1.4695 | Train Acc: 0.398 | Val Loss: 1.5101 | Val Acc: 0.438
+Epoch 04/30 | Train Loss: 1.3924 | Train Acc: 0.443 | Val Loss: 1.4366 | Val Acc: 0.312
+Epoch 05/30 | Train Loss: 1.3106 | Train Acc: 0.477 | Val Loss: 1.3957 | Val Acc: 0.312
+Epoch 06/30 | Train Loss: 1.1954 | Train Acc: 0.545 | Val Loss: 1.3528 | Val Acc: 0.438
+Epoch 07/30 | Train Loss: 1.1199 | Train Acc: 0.614 | Val Loss: 1.3649 | Val Acc: 0.438
+Epoch 08/30 | Train Loss: 1.0463 | Train Acc: 0.580 | Val Loss: 1.3516 | Val Acc: 0.438
+Epoch 09/30 | Train Loss: 0.9227 | Train Acc: 0.693 | Val Loss: 1.2569 | Val Acc: 0.438
+Epoch 10/30 | Train Loss: 0.8653 | Train Acc: 0.739 | Val Loss: 1.3457 | Val Acc: 0.625
+Epoch 11/30 | Train Loss: 0.7675 | Train Acc: 0.795 | Val Loss: 1.3467 | Val Acc: 0.438
+Epoch 12/30 | Train Loss: 0.6903 | Train Acc: 0.784 | Val Loss: 1.4077 | Val Acc: 0.438
+Epoch 13/30 | Train Loss: 0.6761 | Train Acc: 0.795 | Val Loss: 1.4758 | Val Acc: 0.312
+Epoch 14/30 | Train Loss: 0.6345 | Train Acc: 0.818 | Val Loss: 1.4661 | Val Acc: 0.625
+Epoch 15/30 | Train Loss: 0.5931 | Train Acc: 0.818 | Val Loss: 1.5420 | Val Acc: 0.438
+Epoch 16/30 | Train Loss: 0.5454 | Train Acc: 0.795 | Val Loss: 1.4135 | Val Acc: 0.500
+Epoch 17/30 | Train Loss: 0.4714 | Train Acc: 0.898 | Val Loss: 1.5066 | Val Acc: 0.438
+Epoch 18/30 | Train Loss: 0.4189 | Train Acc: 0.898 | Val Loss: 1.4523 | Val Acc: 0.438
+Epoch 19/30 | Train Loss: 0.3888 | Train Acc: 0.898 | Val Loss: 1.3995 | Val Acc: 0.562
+Epoch 20/30 | Train Loss: 0.3678 | Train Acc: 0.920 | Val Loss: 1.4344 | Val Acc: 0.438
+Epoch 21/30 | Train Loss: 0.3722 | Train Acc: 0.909 | Val Loss: 1.4814 | Val Acc: 0.562
+Epoch 22/30 | Train Loss: 0.3278 | Train Acc: 0.920 | Val Loss: 1.4878 | Val Acc: 0.438
+Epoch 23/30 | Train Loss: 0.3178 | Train Acc: 0.886 | Val Loss: 1.3790 | Val Acc: 0.625
+Epoch 24/30 | Train Loss: 0.3216 | Train Acc: 0.932 | Val Loss: 1.4342 | Val Acc: 0.562
+Epoch 25/30 | Train Loss: 0.2593 | Train Acc: 0.943 | Val Loss: 1.4500 | Val Acc: 0.500
+Epoch 26/30 | Train Loss: 0.2683 | Train Acc: 0.898 | Val Loss: 1.4763 | Val Acc: 0.562
+Epoch 27/30 | Train Loss: 0.2551 | Train Acc: 0.932 | Val Loss: 1.5725 | Val Acc: 0.438
+Epoch 28/30 | Train Loss: 0.2376 | Train Acc: 0.898 | Val Loss: 1.5130 | Val Acc: 0.562
+Epoch 29/30 | Train Loss: 0.2487 | Train Acc: 0.943 | Val Loss: 1.5346 | Val Acc: 0.562
+Epoch 30/30 | Train Loss: 0.2122 | Train Acc: 0.943 | Val Loss: 1.7194 | Val Acc: 0.438
+
+Training completed.
+Best validation accuracy: 0.625
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[0 1 0 0 0]
+ [0 0 0 3 1]
+ [0 0 4 0 0]
+ [0 0 0 3 0]
+ [0 0 1 0 3]]
+
+===== [5/5] fold=5 val 수행자: ['SignWiki_bookshelf', '날마다 배우는 수어', '수어로 보는 대한민국정부', '시인을 위한 한국어-수어 사전', '유토순', '충북시청자미디어센터'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (83, 30, 99) | val (21, 30, 99)
+Epoch 01/30 | Train Loss: 1.6399 | Train Acc: 0.217 | Val Loss: 1.5559 | Val Acc: 0.286
+Epoch 02/30 | Train Loss: 1.5428 | Train Acc: 0.398 | Val Loss: 1.5325 | Val Acc: 0.286
+Epoch 03/30 | Train Loss: 1.4828 | Train Acc: 0.361 | Val Loss: 1.4756 | Val Acc: 0.286
+Epoch 04/30 | Train Loss: 1.4049 | Train Acc: 0.470 | Val Loss: 1.3917 | Val Acc: 0.333
+Epoch 05/30 | Train Loss: 1.3156 | Train Acc: 0.494 | Val Loss: 1.4405 | Val Acc: 0.286
+Epoch 06/30 | Train Loss: 1.2311 | Train Acc: 0.446 | Val Loss: 1.2982 | Val Acc: 0.333
+Epoch 07/30 | Train Loss: 1.1477 | Train Acc: 0.530 | Val Loss: 1.2407 | Val Acc: 0.333
+Epoch 08/30 | Train Loss: 1.0495 | Train Acc: 0.542 | Val Loss: 1.2394 | Val Acc: 0.571
+Epoch 09/30 | Train Loss: 0.9976 | Train Acc: 0.723 | Val Loss: 1.1442 | Val Acc: 0.524
+Epoch 10/30 | Train Loss: 0.9339 | Train Acc: 0.602 | Val Loss: 1.1044 | Val Acc: 0.333
+Epoch 11/30 | Train Loss: 0.9122 | Train Acc: 0.602 | Val Loss: 0.9362 | Val Acc: 0.762
+Epoch 12/30 | Train Loss: 0.9087 | Train Acc: 0.699 | Val Loss: 1.0690 | Val Acc: 0.667
+Epoch 13/30 | Train Loss: 0.8534 | Train Acc: 0.711 | Val Loss: 0.9116 | Val Acc: 0.762
+Epoch 14/30 | Train Loss: 0.8375 | Train Acc: 0.735 | Val Loss: 0.7272 | Val Acc: 0.810
+Epoch 15/30 | Train Loss: 0.7378 | Train Acc: 0.771 | Val Loss: 1.4443 | Val Acc: 0.429
+Epoch 16/30 | Train Loss: 0.6898 | Train Acc: 0.783 | Val Loss: 0.6892 | Val Acc: 0.810
+Epoch 17/30 | Train Loss: 0.6360 | Train Acc: 0.819 | Val Loss: 0.9847 | Val Acc: 0.571
+Epoch 18/30 | Train Loss: 0.6072 | Train Acc: 0.807 | Val Loss: 0.9278 | Val Acc: 0.667
+Epoch 19/30 | Train Loss: 0.5387 | Train Acc: 0.843 | Val Loss: 0.6371 | Val Acc: 0.762
+Epoch 20/30 | Train Loss: 0.4968 | Train Acc: 0.855 | Val Loss: 0.7403 | Val Acc: 0.762
+Epoch 21/30 | Train Loss: 0.4906 | Train Acc: 0.855 | Val Loss: 0.8246 | Val Acc: 0.714
+Epoch 22/30 | Train Loss: 0.4316 | Train Acc: 0.928 | Val Loss: 0.6127 | Val Acc: 0.714
+Epoch 23/30 | Train Loss: 0.4061 | Train Acc: 0.904 | Val Loss: 0.6793 | Val Acc: 0.762
+Epoch 24/30 | Train Loss: 0.3925 | Train Acc: 0.904 | Val Loss: 0.6706 | Val Acc: 0.762
+Epoch 25/30 | Train Loss: 0.3539 | Train Acc: 0.940 | Val Loss: 0.5728 | Val Acc: 0.762
+Epoch 26/30 | Train Loss: 0.3495 | Train Acc: 0.940 | Val Loss: 0.6602 | Val Acc: 0.714
+Epoch 27/30 | Train Loss: 0.3404 | Train Acc: 0.904 | Val Loss: 0.7411 | Val Acc: 0.714
+Epoch 28/30 | Train Loss: 0.3178 | Train Acc: 0.904 | Val Loss: 0.5271 | Val Acc: 0.810
+Epoch 29/30 | Train Loss: 0.3092 | Train Acc: 0.928 | Val Loss: 0.6075 | Val Acc: 0.762
+Epoch 30/30 | Train Loss: 0.3203 | Train Acc: 0.928 | Val Loss: 0.5401 | Val Acc: 0.810
+
+Training completed.
+Best validation accuracy: 0.810
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[0 1 0 0 1]
+ [1 4 0 0 0]
+ [0 0 4 0 0]
+ [0 0 0 4 1]
+ [0 0 0 0 5]]
+
+================ 요약 ================
+run1 fold1: best 0.800 (ep20) | last 0.760 | val 25조각
+run2 fold2: best 0.800 (ep19) | last 0.800 | val 20조각
+run3 fold3: best 0.864 (ep29) | last 0.773 | val 22조각
+run4 fold4: best 0.625 (ep10) | last 0.438 | val 16조각
+run5 fold5: best 0.809 (ep14) | last 0.809 | val 21조각
+best_val_acc  평균 0.780 ± 0.090
+last_val_acc  평균 0.716 ± 0.157
+클래스별 재현율(5번 합친 혼동 행렬): {'again': 0.1875, 'dontknow': 0.75, 'goodwork': 0.8889, 'know': 0.9565, 'slow': 0.963}
+합친 혼동 행렬 (행=정답, 열=예측): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[ 3  6  0  6  1]
+ [ 1 15  0  3  1]
+ [ 0  0 16  0  2]
+ [ 0  0  0 22  1]
+ [ 0  0  1  0 26]]
+→ /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/results/repeat_baseline_v2
+Val 수행자: ['SignWiki_green', '유손생', '제주도농아복지관', '주넌쌤의 수어놀이터', '한국수어 초급4강']
+
+Class: again
+  Train videos: 7
+  Val videos:   3
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (79, 30, 225)
+y_train: (79,)
+X_val:   (25, 30, 225)
+y_val:   (25,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+Val 수행자: ['Human Korean', 'SignWiki_blinds', '국립국어원 한국수어사전', '나인커뮤니케이션', '대전광역시립손소리복지관', '전 국민 수어배우기 프로젝트']
+
+Class: again
+  Train videos: 8
+  Val videos:   2
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (84, 30, 225)
+y_train: (84,)
+X_val:   (20, 30, 225)
+y_val:   (20,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+Val 수행자: ['경상남도장애인종합복지관', '국립특수교육원', '마블 타임즈', '맑은공명', '손사탕', '제주시']
+
+Class: again
+  Train videos: 8
+  Val videos:   2
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (82, 30, 225)
+y_train: (82,)
+X_val:   (22, 30, 225)
+y_val:   (22,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+Val 수행자: ['다정다감 서귀포', '더드림수화', '수어 구쌤', '큰손요정']
+
+Class: again
+  Train videos: 9
+  Val videos:   1
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (88, 30, 225)
+y_train: (88,)
+X_val:   (16, 30, 225)
+y_val:   (16,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+Val 수행자: ['SignWiki_bookshelf', '날마다 배우는 수어', '수어로 보는 대한민국정부', '시인을 위한 한국어-수어 사전', '유토순', '충북시청자미디어센터']
+
+Class: again
+  Train videos: 8
+  Val videos:   2
+
+Class: dontknow
+  Train videos: 8
+  Val videos:   2
+
+Class: goodwork
+  Train videos: 8
+  Val videos:   2
+
+Class: know
+  Train videos: 8
+  Val videos:   2
+
+Class: slow
+  Train videos: 8
+  Val videos:   2
+
+Dataset created successfully!
+X_train: (83, 30, 225)
+y_train: (83,)
+X_val:   (21, 30, 225)
+y_val:   (21,)
+Labels:  {'again': 0, 'dontknow': 1, 'goodwork': 2, 'know': 3, 'slow': 4}
+
+===== [1/5] fold=1 val 수행자: ['SignWiki_green', '유손생', '제주도농아복지관', '주넌쌤의 수어놀이터', '한국수어 초급4강'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (79, 30, 225) | val (25, 30, 225)
+Epoch 01/30 | Train Loss: 1.6212 | Train Acc: 0.203 | Val Loss: 1.5481 | Val Acc: 0.480
+Epoch 02/30 | Train Loss: 1.5470 | Train Acc: 0.304 | Val Loss: 1.5201 | Val Acc: 0.560
+Epoch 03/30 | Train Loss: 1.4670 | Train Acc: 0.380 | Val Loss: 1.4409 | Val Acc: 0.400
+Epoch 04/30 | Train Loss: 1.3817 | Train Acc: 0.316 | Val Loss: 1.3710 | Val Acc: 0.600
+Epoch 05/30 | Train Loss: 1.2463 | Train Acc: 0.696 | Val Loss: 1.2779 | Val Acc: 0.760
+Epoch 06/30 | Train Loss: 1.0932 | Train Acc: 0.747 | Val Loss: 1.1287 | Val Acc: 0.640
+Epoch 07/30 | Train Loss: 0.9446 | Train Acc: 0.759 | Val Loss: 1.0591 | Val Acc: 0.520
+Epoch 08/30 | Train Loss: 0.7959 | Train Acc: 0.823 | Val Loss: 0.9634 | Val Acc: 0.800
+Epoch 09/30 | Train Loss: 0.6789 | Train Acc: 0.785 | Val Loss: 0.8572 | Val Acc: 0.760
+Epoch 10/30 | Train Loss: 0.5647 | Train Acc: 0.899 | Val Loss: 0.7651 | Val Acc: 0.640
+Epoch 11/30 | Train Loss: 0.4758 | Train Acc: 0.886 | Val Loss: 0.8220 | Val Acc: 0.800
+Epoch 12/30 | Train Loss: 0.4287 | Train Acc: 0.899 | Val Loss: 0.7153 | Val Acc: 0.800
+Epoch 13/30 | Train Loss: 0.3572 | Train Acc: 0.911 | Val Loss: 0.6316 | Val Acc: 0.800
+Epoch 14/30 | Train Loss: 0.3074 | Train Acc: 0.962 | Val Loss: 0.6130 | Val Acc: 0.800
+Epoch 15/30 | Train Loss: 0.2725 | Train Acc: 0.924 | Val Loss: 0.6843 | Val Acc: 0.800
+Epoch 16/30 | Train Loss: 0.2468 | Train Acc: 0.937 | Val Loss: 0.5457 | Val Acc: 0.800
+Epoch 17/30 | Train Loss: 0.2003 | Train Acc: 0.975 | Val Loss: 0.5119 | Val Acc: 0.800
+Epoch 18/30 | Train Loss: 0.1673 | Train Acc: 0.975 | Val Loss: 0.5224 | Val Acc: 0.800
+Epoch 19/30 | Train Loss: 0.1552 | Train Acc: 0.949 | Val Loss: 0.4386 | Val Acc: 0.800
+Epoch 20/30 | Train Loss: 0.1268 | Train Acc: 0.975 | Val Loss: 0.4820 | Val Acc: 0.800
+Epoch 21/30 | Train Loss: 0.1228 | Train Acc: 0.975 | Val Loss: 0.4685 | Val Acc: 0.800
+Epoch 22/30 | Train Loss: 0.0968 | Train Acc: 0.987 | Val Loss: 0.3512 | Val Acc: 0.920
+Epoch 23/30 | Train Loss: 0.0895 | Train Acc: 0.987 | Val Loss: 0.3867 | Val Acc: 0.800
+Epoch 24/30 | Train Loss: 0.0767 | Train Acc: 0.987 | Val Loss: 0.4300 | Val Acc: 0.800
+Epoch 25/30 | Train Loss: 0.0765 | Train Acc: 0.987 | Val Loss: 0.4085 | Val Acc: 0.800
+Epoch 26/30 | Train Loss: 0.0672 | Train Acc: 0.987 | Val Loss: 0.2865 | Val Acc: 0.920
+Epoch 27/30 | Train Loss: 0.0574 | Train Acc: 1.000 | Val Loss: 0.4031 | Val Acc: 0.800
+Epoch 28/30 | Train Loss: 0.0584 | Train Acc: 0.987 | Val Loss: 0.4487 | Val Acc: 0.800
+Epoch 29/30 | Train Loss: 0.0473 | Train Acc: 1.000 | Val Loss: 0.2692 | Val Acc: 0.920
+Epoch 30/30 | Train Loss: 0.0450 | Train Acc: 1.000 | Val Loss: 0.3004 | Val Acc: 0.840
+
+Training completed.
+Best validation accuracy: 0.920
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[3 0 0 2 0]
+ [0 4 0 0 0]
+ [0 0 2 0 0]
+ [0 0 0 7 0]
+ [0 0 0 0 7]]
+
+===== [2/5] fold=2 val 수행자: ['Human Korean', 'SignWiki_blinds', '국립국어원 한국수어사전', '나인커뮤니케이션', '대전광역시립손소리복지관', '전 국민 수어배우기 프로젝트'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (84, 30, 225) | val (20, 30, 225)
+Epoch 01/30 | Train Loss: 1.6069 | Train Acc: 0.214 | Val Loss: 1.5862 | Val Acc: 0.250
+Epoch 02/30 | Train Loss: 1.5188 | Train Acc: 0.262 | Val Loss: 1.4914 | Val Acc: 0.400
+Epoch 03/30 | Train Loss: 1.4369 | Train Acc: 0.595 | Val Loss: 1.4309 | Val Acc: 0.450
+Epoch 04/30 | Train Loss: 1.2858 | Train Acc: 0.738 | Val Loss: 1.3422 | Val Acc: 0.400
+Epoch 05/30 | Train Loss: 1.1541 | Train Acc: 0.631 | Val Loss: 1.2350 | Val Acc: 0.400
+Epoch 06/30 | Train Loss: 1.0233 | Train Acc: 0.738 | Val Loss: 1.1919 | Val Acc: 0.600
+Epoch 07/30 | Train Loss: 0.8687 | Train Acc: 0.833 | Val Loss: 1.0839 | Val Acc: 0.500
+Epoch 08/30 | Train Loss: 0.7108 | Train Acc: 0.810 | Val Loss: 0.9362 | Val Acc: 0.600
+Epoch 09/30 | Train Loss: 0.6667 | Train Acc: 0.833 | Val Loss: 0.8569 | Val Acc: 0.600
+Epoch 10/30 | Train Loss: 0.5676 | Train Acc: 0.869 | Val Loss: 0.9281 | Val Acc: 0.500
+Epoch 11/30 | Train Loss: 0.4778 | Train Acc: 0.869 | Val Loss: 0.9082 | Val Acc: 0.700
+Epoch 12/30 | Train Loss: 0.4568 | Train Acc: 0.869 | Val Loss: 0.8058 | Val Acc: 0.650
+Epoch 13/30 | Train Loss: 0.3782 | Train Acc: 0.881 | Val Loss: 0.7181 | Val Acc: 0.700
+Epoch 14/30 | Train Loss: 0.3497 | Train Acc: 0.917 | Val Loss: 0.7153 | Val Acc: 0.500
+Epoch 15/30 | Train Loss: 0.3047 | Train Acc: 0.929 | Val Loss: 0.6918 | Val Acc: 0.700
+Epoch 16/30 | Train Loss: 0.2909 | Train Acc: 0.905 | Val Loss: 0.6943 | Val Acc: 0.550
+Epoch 17/30 | Train Loss: 0.2563 | Train Acc: 0.929 | Val Loss: 0.5702 | Val Acc: 0.850
+Epoch 18/30 | Train Loss: 0.2398 | Train Acc: 0.964 | Val Loss: 0.5731 | Val Acc: 0.750
+Epoch 19/30 | Train Loss: 0.2315 | Train Acc: 0.940 | Val Loss: 0.5829 | Val Acc: 0.650
+Epoch 20/30 | Train Loss: 0.2370 | Train Acc: 0.893 | Val Loss: 0.4950 | Val Acc: 0.950
+Epoch 21/30 | Train Loss: 0.1804 | Train Acc: 0.964 | Val Loss: 0.4445 | Val Acc: 0.900
+Epoch 22/30 | Train Loss: 0.1827 | Train Acc: 0.964 | Val Loss: 0.4324 | Val Acc: 0.900
+Epoch 23/30 | Train Loss: 0.1783 | Train Acc: 0.940 | Val Loss: 0.5571 | Val Acc: 0.650
+Epoch 24/30 | Train Loss: 0.1733 | Train Acc: 0.929 | Val Loss: 0.3940 | Val Acc: 0.850
+Epoch 25/30 | Train Loss: 0.1217 | Train Acc: 0.988 | Val Loss: 0.3349 | Val Acc: 0.950
+Epoch 26/30 | Train Loss: 0.1301 | Train Acc: 0.988 | Val Loss: 0.3519 | Val Acc: 0.900
+Epoch 27/30 | Train Loss: 0.1504 | Train Acc: 0.952 | Val Loss: 0.3453 | Val Acc: 0.850
+Epoch 28/30 | Train Loss: 0.1202 | Train Acc: 0.964 | Val Loss: 0.2917 | Val Acc: 0.950
+Epoch 29/30 | Train Loss: 0.0908 | Train Acc: 0.988 | Val Loss: 0.3487 | Val Acc: 0.900
+Epoch 30/30 | Train Loss: 0.0854 | Train Acc: 0.988 | Val Loss: 0.2619 | Val Acc: 0.900
+
+Training completed.
+Best validation accuracy: 0.950
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[6 0 0 0 0]
+ [1 3 0 0 0]
+ [0 0 2 0 0]
+ [0 0 0 3 0]
+ [0 0 0 0 5]]
+
+===== [3/5] fold=3 val 수행자: ['경상남도장애인종합복지관', '국립특수교육원', '마블 타임즈', '맑은공명', '손사탕', '제주시'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (82, 30, 225) | val (22, 30, 225)
+Epoch 01/30 | Train Loss: 1.6278 | Train Acc: 0.232 | Val Loss: 1.6036 | Val Acc: 0.273
+Epoch 02/30 | Train Loss: 1.5705 | Train Acc: 0.171 | Val Loss: 1.5590 | Val Acc: 0.409
+Epoch 03/30 | Train Loss: 1.4951 | Train Acc: 0.427 | Val Loss: 1.4602 | Val Acc: 0.273
+Epoch 04/30 | Train Loss: 1.4303 | Train Acc: 0.427 | Val Loss: 1.4252 | Val Acc: 0.318
+Epoch 05/30 | Train Loss: 1.3467 | Train Acc: 0.476 | Val Loss: 1.3887 | Val Acc: 0.409
+Epoch 06/30 | Train Loss: 1.2242 | Train Acc: 0.585 | Val Loss: 1.2081 | Val Acc: 0.591
+Epoch 07/30 | Train Loss: 1.0762 | Train Acc: 0.793 | Val Loss: 1.1481 | Val Acc: 0.682
+Epoch 08/30 | Train Loss: 1.0106 | Train Acc: 0.780 | Val Loss: 0.9493 | Val Acc: 0.864
+Epoch 09/30 | Train Loss: 0.8517 | Train Acc: 0.854 | Val Loss: 0.9068 | Val Acc: 0.773
+Epoch 10/30 | Train Loss: 0.7681 | Train Acc: 0.780 | Val Loss: 0.7622 | Val Acc: 0.864
+Epoch 11/30 | Train Loss: 0.6625 | Train Acc: 0.780 | Val Loss: 0.8089 | Val Acc: 0.682
+Epoch 12/30 | Train Loss: 0.6512 | Train Acc: 0.695 | Val Loss: 0.5899 | Val Acc: 0.909
+Epoch 13/30 | Train Loss: 0.5221 | Train Acc: 0.829 | Val Loss: 0.6054 | Val Acc: 0.818
+Epoch 14/30 | Train Loss: 0.4577 | Train Acc: 0.915 | Val Loss: 0.5953 | Val Acc: 0.955
+Epoch 15/30 | Train Loss: 0.3922 | Train Acc: 0.915 | Val Loss: 0.4773 | Val Acc: 0.818
+Epoch 16/30 | Train Loss: 0.3592 | Train Acc: 0.915 | Val Loss: 0.4225 | Val Acc: 0.955
+Epoch 17/30 | Train Loss: 0.2997 | Train Acc: 0.963 | Val Loss: 0.4700 | Val Acc: 0.955
+Epoch 18/30 | Train Loss: 0.2810 | Train Acc: 0.963 | Val Loss: 0.3846 | Val Acc: 0.909
+Epoch 19/30 | Train Loss: 0.2246 | Train Acc: 0.976 | Val Loss: 0.3962 | Val Acc: 0.864
+Epoch 20/30 | Train Loss: 0.2040 | Train Acc: 0.988 | Val Loss: 0.4000 | Val Acc: 0.909
+Epoch 21/30 | Train Loss: 0.1743 | Train Acc: 0.988 | Val Loss: 0.3469 | Val Acc: 0.864
+Epoch 22/30 | Train Loss: 0.1704 | Train Acc: 0.988 | Val Loss: 0.3266 | Val Acc: 0.955
+Epoch 23/30 | Train Loss: 0.1373 | Train Acc: 0.988 | Val Loss: 0.3154 | Val Acc: 0.955
+Epoch 24/30 | Train Loss: 0.1248 | Train Acc: 1.000 | Val Loss: 0.3171 | Val Acc: 0.864
+Epoch 25/30 | Train Loss: 0.1024 | Train Acc: 1.000 | Val Loss: 0.3255 | Val Acc: 0.955
+Epoch 26/30 | Train Loss: 0.1011 | Train Acc: 0.988 | Val Loss: 0.3028 | Val Acc: 0.955
+Epoch 27/30 | Train Loss: 0.1070 | Train Acc: 1.000 | Val Loss: 0.3012 | Val Acc: 0.955
+Epoch 28/30 | Train Loss: 0.0711 | Train Acc: 1.000 | Val Loss: 0.3304 | Val Acc: 0.909
+Epoch 29/30 | Train Loss: 0.0835 | Train Acc: 0.988 | Val Loss: 0.2915 | Val Acc: 0.955
+Epoch 30/30 | Train Loss: 0.0646 | Train Acc: 1.000 | Val Loss: 0.2810 | Val Acc: 0.955
+
+Training completed.
+Best validation accuracy: 0.955
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[1 1 0 0 0]
+ [0 3 0 0 0]
+ [0 0 6 0 0]
+ [0 0 0 5 0]
+ [0 0 0 0 6]]
+
+===== [4/5] fold=4 val 수행자: ['다정다감 서귀포', '더드림수화', '수어 구쌤', '큰손요정'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (88, 30, 225) | val (16, 30, 225)
+Epoch 01/30 | Train Loss: 1.6293 | Train Acc: 0.182 | Val Loss: 1.5844 | Val Acc: 0.312
+Epoch 02/30 | Train Loss: 1.5174 | Train Acc: 0.432 | Val Loss: 1.5357 | Val Acc: 0.438
+Epoch 03/30 | Train Loss: 1.4097 | Train Acc: 0.455 | Val Loss: 1.4932 | Val Acc: 0.438
+Epoch 04/30 | Train Loss: 1.2891 | Train Acc: 0.500 | Val Loss: 1.3975 | Val Acc: 0.438
+Epoch 05/30 | Train Loss: 1.1522 | Train Acc: 0.625 | Val Loss: 1.3118 | Val Acc: 0.438
+Epoch 06/30 | Train Loss: 0.9990 | Train Acc: 0.648 | Val Loss: 1.2500 | Val Acc: 0.438
+Epoch 07/30 | Train Loss: 0.8659 | Train Acc: 0.830 | Val Loss: 1.1967 | Val Acc: 0.500
+Epoch 08/30 | Train Loss: 0.7251 | Train Acc: 0.830 | Val Loss: 1.0835 | Val Acc: 0.438
+Epoch 09/30 | Train Loss: 0.6324 | Train Acc: 0.830 | Val Loss: 1.1921 | Val Acc: 0.562
+Epoch 10/30 | Train Loss: 0.5277 | Train Acc: 0.886 | Val Loss: 1.0089 | Val Acc: 0.500
+Epoch 11/30 | Train Loss: 0.4489 | Train Acc: 0.920 | Val Loss: 1.0667 | Val Acc: 0.688
+Epoch 12/30 | Train Loss: 0.3910 | Train Acc: 0.943 | Val Loss: 1.0940 | Val Acc: 0.625
+Epoch 13/30 | Train Loss: 0.3514 | Train Acc: 0.920 | Val Loss: 1.0759 | Val Acc: 0.625
+Epoch 14/30 | Train Loss: 0.2817 | Train Acc: 0.943 | Val Loss: 1.0625 | Val Acc: 0.625
+Epoch 15/30 | Train Loss: 0.2608 | Train Acc: 0.977 | Val Loss: 1.1357 | Val Acc: 0.625
+Epoch 16/30 | Train Loss: 0.2309 | Train Acc: 0.966 | Val Loss: 1.0060 | Val Acc: 0.625
+Epoch 17/30 | Train Loss: 0.1874 | Train Acc: 0.966 | Val Loss: 1.1354 | Val Acc: 0.688
+Epoch 18/30 | Train Loss: 0.1875 | Train Acc: 0.966 | Val Loss: 1.1617 | Val Acc: 0.688
+Epoch 19/30 | Train Loss: 0.1454 | Train Acc: 0.977 | Val Loss: 1.0035 | Val Acc: 0.625
+Epoch 20/30 | Train Loss: 0.1358 | Train Acc: 0.989 | Val Loss: 1.1109 | Val Acc: 0.688
+Epoch 21/30 | Train Loss: 0.1206 | Train Acc: 0.989 | Val Loss: 0.9712 | Val Acc: 0.625
+Epoch 22/30 | Train Loss: 0.1085 | Train Acc: 0.989 | Val Loss: 1.1485 | Val Acc: 0.688
+Epoch 23/30 | Train Loss: 0.0950 | Train Acc: 0.977 | Val Loss: 1.0117 | Val Acc: 0.688
+Epoch 24/30 | Train Loss: 0.0784 | Train Acc: 1.000 | Val Loss: 1.1444 | Val Acc: 0.688
+Epoch 25/30 | Train Loss: 0.0774 | Train Acc: 0.977 | Val Loss: 1.0095 | Val Acc: 0.688
+Epoch 26/30 | Train Loss: 0.0700 | Train Acc: 1.000 | Val Loss: 1.0375 | Val Acc: 0.688
+Epoch 27/30 | Train Loss: 0.0555 | Train Acc: 1.000 | Val Loss: 1.2143 | Val Acc: 0.688
+Epoch 28/30 | Train Loss: 0.0536 | Train Acc: 1.000 | Val Loss: 0.9747 | Val Acc: 0.688
+Epoch 29/30 | Train Loss: 0.0532 | Train Acc: 1.000 | Val Loss: 1.0969 | Val Acc: 0.688
+Epoch 30/30 | Train Loss: 0.0418 | Train Acc: 1.000 | Val Loss: 1.2158 | Val Acc: 0.688
+
+Training completed.
+Best validation accuracy: 0.688
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[0 1 0 0 0]
+ [0 0 0 3 1]
+ [0 0 4 0 0]
+ [0 0 0 3 0]
+ [0 0 0 0 4]]
+
+===== [5/5] fold=5 val 수행자: ['SignWiki_bookshelf', '날마다 배우는 수어', '수어로 보는 대한민국정부', '시인을 위한 한국어-수어 사전', '유토순', '충북시청자미디어센터'] =====
+Device: cpu
+Classes: ['again', 'dontknow', 'goodwork', 'know', 'slow'] | train (83, 30, 225) | val (21, 30, 225)
+Epoch 01/30 | Train Loss: 1.6039 | Train Acc: 0.205 | Val Loss: 1.5579 | Val Acc: 0.238
+Epoch 02/30 | Train Loss: 1.5460 | Train Acc: 0.265 | Val Loss: 1.5482 | Val Acc: 0.238
+Epoch 03/30 | Train Loss: 1.4724 | Train Acc: 0.277 | Val Loss: 1.4537 | Val Acc: 0.286
+Epoch 04/30 | Train Loss: 1.3920 | Train Acc: 0.373 | Val Loss: 1.3581 | Val Acc: 0.286
+Epoch 05/30 | Train Loss: 1.2627 | Train Acc: 0.494 | Val Loss: 1.2873 | Val Acc: 0.476
+Epoch 06/30 | Train Loss: 1.1305 | Train Acc: 0.687 | Val Loss: 1.1679 | Val Acc: 0.524
+Epoch 07/30 | Train Loss: 1.0043 | Train Acc: 0.699 | Val Loss: 1.1170 | Val Acc: 0.524
+Epoch 08/30 | Train Loss: 0.8875 | Train Acc: 0.735 | Val Loss: 1.0011 | Val Acc: 0.667
+Epoch 09/30 | Train Loss: 0.7752 | Train Acc: 0.735 | Val Loss: 0.8707 | Val Acc: 0.571
+Epoch 10/30 | Train Loss: 0.6867 | Train Acc: 0.795 | Val Loss: 0.8474 | Val Acc: 0.810
+Epoch 11/30 | Train Loss: 0.6131 | Train Acc: 0.831 | Val Loss: 0.7897 | Val Acc: 0.714
+Epoch 12/30 | Train Loss: 0.5476 | Train Acc: 0.892 | Val Loss: 0.7331 | Val Acc: 0.714
+Epoch 13/30 | Train Loss: 0.5297 | Train Acc: 0.855 | Val Loss: 0.5959 | Val Acc: 0.810
+Epoch 14/30 | Train Loss: 0.4733 | Train Acc: 0.855 | Val Loss: 0.5733 | Val Acc: 0.810
+Epoch 15/30 | Train Loss: 0.4092 | Train Acc: 0.916 | Val Loss: 0.6748 | Val Acc: 0.714
+Epoch 16/30 | Train Loss: 0.3781 | Train Acc: 0.916 | Val Loss: 0.4897 | Val Acc: 0.857
+Epoch 17/30 | Train Loss: 0.3415 | Train Acc: 0.904 | Val Loss: 0.5515 | Val Acc: 0.714
+Epoch 18/30 | Train Loss: 0.2826 | Train Acc: 0.940 | Val Loss: 0.5467 | Val Acc: 0.762
+Epoch 19/30 | Train Loss: 0.2873 | Train Acc: 0.928 | Val Loss: 0.4285 | Val Acc: 0.762
+Epoch 20/30 | Train Loss: 0.2370 | Train Acc: 0.964 | Val Loss: 0.4408 | Val Acc: 0.762
+Epoch 21/30 | Train Loss: 0.1967 | Train Acc: 0.976 | Val Loss: 0.5169 | Val Acc: 0.714
+Epoch 22/30 | Train Loss: 0.1725 | Train Acc: 0.988 | Val Loss: 0.4401 | Val Acc: 0.762
+Epoch 23/30 | Train Loss: 0.1552 | Train Acc: 0.988 | Val Loss: 0.3869 | Val Acc: 0.810
+Epoch 24/30 | Train Loss: 0.1373 | Train Acc: 0.988 | Val Loss: 0.4032 | Val Acc: 0.810
+Epoch 25/30 | Train Loss: 0.1228 | Train Acc: 0.988 | Val Loss: 0.4245 | Val Acc: 0.762
+Epoch 26/30 | Train Loss: 0.1170 | Train Acc: 0.976 | Val Loss: 0.3633 | Val Acc: 0.762
+Epoch 27/30 | Train Loss: 0.1160 | Train Acc: 0.976 | Val Loss: 0.3630 | Val Acc: 0.810
+Epoch 28/30 | Train Loss: 0.0898 | Train Acc: 0.988 | Val Loss: 0.4599 | Val Acc: 0.762
+Epoch 29/30 | Train Loss: 0.0884 | Train Acc: 0.988 | Val Loss: 0.4009 | Val Acc: 0.810
+Epoch 30/30 | Train Loss: 0.0744 | Train Acc: 1.000 | Val Loss: 0.3802 | Val Acc: 0.857
+
+Training completed.
+Best validation accuracy: 0.857
+Confusion matrix (rows=true, cols=pred): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[1 0 1 0 0]
+ [1 4 0 0 0]
+ [0 0 4 0 0]
+ [0 0 0 4 1]
+ [0 0 0 0 5]]
+
+================ 요약 ================
+run1 fold1: best 0.920 (ep22) | last 0.840 | val 25조각
+run2 fold2: best 0.950 (ep20) | last 0.900 | val 20조각
+run3 fold3: best 0.955 (ep14) | last 0.955 | val 22조각
+run4 fold4: best 0.688 (ep11) | last 0.688 | val 16조각
+run5 fold5: best 0.857 (ep16) | last 0.857 | val 21조각
+best_val_acc  평균 0.874 ± 0.111
+last_val_acc  평균 0.848 ± 0.100
+클래스별 재현율(5번 합친 혼동 행렬): {'again': 0.6875, 'dontknow': 0.7, 'goodwork': 1.0, 'know': 0.9565, 'slow': 1.0}
+합친 혼동 행렬 (행=정답, 열=예측): ['again', 'dontknow', 'goodwork', 'know', 'slow']
+[[11  2  1  2  0]
+ [ 2 14  0  3  1]
+ [ 0  0 18  0  0]
+ [ 0  0  0 22  1]
+ [ 0  0  0  0 27]]
+→ /Users/kwonjiyeon/Downloads/AI_ML_Python_Final/final_project/results/repeat_exp1_hands_v2

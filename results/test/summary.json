@@ -1,0 +1,189 @@
+{
+  "rules": "results/test_protocol.md",
+  "model": "checkpoints/final_mlp.pth",
+  "persons": {
+    "friend": {
+      "videos": 5,
+      "video_correct": 4,
+      "video_acc": 0.8,
+      "windows": 11,
+      "window_correct": 9,
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ]
+    },
+    "ALL": {
+      "videos": 25,
+      "video_correct": 24,
+      "video_acc": 0.96,
+      "windows": 41,
+      "window_correct": 38,
+      "confusion_matrix": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          5,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          5
+        ]
+      ]
+    },
+    "friend2": {
+      "videos": 10,
+      "video_correct": 10,
+      "video_acc": 1.0,
+      "windows": 16,
+      "window_correct": 15,
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    },
+    "jiyeon": {
+      "videos": 10,
+      "video_correct": 10,
+      "video_acc": 1.0,
+      "windows": 14,
+      "window_correct": 14,
+      "confusion_matrix": [
+        [
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      ]
+    }
+  },
+  "class_order": [
+    "again",
+    "dontknow",
+    "goodwork",
+    "know",
+    "slow"
+  ]
+}

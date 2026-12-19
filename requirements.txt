@@ -1,0 +1,13 @@
+# Python 3.9 (3.9.25에서 확인)
+torch==2.8.0
+numpy==1.26.4
+mediapipe==0.10.21
+opencv-contrib-python==4.11.0.86
+scikit-learn==1.6.1
+matplotlib==3.9.4
+pandas==2.3.3
+pillow==11.3.0
+imageio-ffmpeg==0.6.0
+tqdm==4.70.1
+pytubefix==11.4.0
+protobuf==4.25.9

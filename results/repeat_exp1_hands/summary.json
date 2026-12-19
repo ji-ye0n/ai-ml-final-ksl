@@ -1,0 +1,20 @@
+{
+  "K": 5,
+  "tag": "exp1_hands",
+  "features": "pose_hands",
+  "input_shape": [
+    30,
+    225
+  ],
+  "best_val_acc_mean": 0.8576,
+  "best_val_acc_std": 0.0959,
+  "last_val_acc_mean": 0.8177,
+  "last_val_acc_std": 0.0992,
+  "per_class_recall_summed_cm": {
+    "again": 0.65,
+    "dontknow": 0.8077,
+    "goodwork": 0.84,
+    "know": 0.931,
+    "slow": 0.9211
+  }
+}
