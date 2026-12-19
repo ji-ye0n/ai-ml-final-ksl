@@ -32,6 +32,7 @@ data/raw_keypoints/       Pose 키포인트 npz (50클립, 앞뒤 대기 자세 
 data/raw_hands/           Hands 키포인트 npz (50클립, v2)
 data/keypoints_v1/        대기 자세 제거 전(v1) 키포인트 (베이스라인 v1 결과 재현용)
 data/clip_candidates.csv  학습 영상 출처(채널·URL)·구간·라벨 (use=O 인 50개 사용)
+data/dataset/             단일 분할 데이터셋 예시 (X/y .npy, labels.json = 라벨 번호, split.json = 학습·검증 영상)
 data/test_keypoints/      테스트 영상 Pose 키포인트
 data/test_hands/          테스트 영상 Hands 키포인트
 checkpoints/              final_mlp.pth (최종 모델), final_config.json
@@ -43,6 +44,8 @@ results/                  실험별 결과 (summary.json, 혼동 행렬), test/ 
 ## 3. 재실행 순서
 
 레포에 키포인트가 들어 있으므로 **p2부터 바로 실행**된다. p3_2는 안에서 p2(데이터셋 만들기)를 먼저 실행한다.
+
+수업 흐름의 `p1_2_post_processing`(발 기준 높이 보정, Unity용 CSV 내보내기)은 쓰지 않는다. 수어는 상반신 동작이라 발(땅) 기준 보정이 필요 없어서, p2가 `data/raw_keypoints`의 MediaPipe world 좌표를 바로 읽는다.
 
 ```
 (영상이 있을 때만) p0_download_videos → p0_2_cut_clips → p1_create_raw_keypoints → p1_3_extract_hands

@@ -1,0 +1,94 @@
+{
+  "val_signers": [
+    "SignWiki_green",
+    "나인커뮤니케이션",
+    "대전광역시립손소리복지관",
+    "시인을 위한 한국어-수어 사전",
+    "유토순",
+    "제주도농아복지관",
+    "제주시",
+    "한국수어 초급4강"
+  ],
+  "classes": {
+    "again": {
+      "train": [
+        "again_01",
+        "again_02",
+        "again_03",
+        "again_05",
+        "again_06",
+        "again_08",
+        "again_09",
+        "again_11"
+      ],
+      "val": [
+        "again_07",
+        "again_10"
+      ]
+    },
+    "dontknow": {
+      "train": [
+        "dontknow_01",
+        "dontknow_02",
+        "dontknow_03",
+        "dontknow_05",
+        "dontknow_07",
+        "dontknow_09",
+        "dontknow_10",
+        "dontknow_11"
+      ],
+      "val": [
+        "dontknow_04",
+        "dontknow_08"
+      ]
+    },
+    "goodwork": {
+      "train": [
+        "goodwork_01",
+        "goodwork_02",
+        "goodwork_05",
+        "goodwork_06",
+        "goodwork_08",
+        "goodwork_09",
+        "goodwork_10",
+        "goodwork_13"
+      ],
+      "val": [
+        "goodwork_11",
+        "goodwork_12"
+      ]
+    },
+    "know": {
+      "train": [
+        "know_01",
+        "know_02",
+        "know_03",
+        "know_05",
+        "know_06",
+        "know_07",
+        "know_08",
+        "know_09"
+      ],
+      "val": [
+        "know_04",
+        "know_10"
+      ]
+    },
+    "slow": {
+      "train": [
+        "slow_01",
+        "slow_02",
+        "slow_03",
+        "slow_05",
+        "slow_06",
+        "slow_10",
+        "slow_15",
+        "slow_19"
+      ],
+      "val": [
+        "slow_07",
+        "slow_08"
+      ]
+    }
+  }
+}
