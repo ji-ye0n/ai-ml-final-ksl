@@ -25,3 +25,4 @@ __pycache__/
 
 # 보고서는 E-class로 따로 제출
 results/report/
+*.command
