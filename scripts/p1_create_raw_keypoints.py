@@ -91,7 +91,7 @@ def main():
     """
     [기말 수정] 유튜브 URL 대신 잘라 둔 클립 폴더를 읽음
       입력: data/raw_videos/<class>/*.mp4   (p0_2_cut_clips.py 결과, 30fps)
-      출력: data/raw_keypoints/<class>/<file>.npz  (교수님 원본과 같은 형식)
+      출력: data/raw_keypoints/<class>/<file>.npz  (제공 코드 원본과 같은 형식)
     테스트 영상: python scripts/p1_create_raw_keypoints.py test
       입력: data/test_videos/*.mp4 → 출력: data/test_keypoints/*.npz
     Pose 미검출 프레임은 원본처럼 저장하지 않고, 검출률을 data/p1_detect_log.csv 에 기록

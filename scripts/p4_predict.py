@@ -1,4 +1,4 @@
-# scripts/p4_predict.py  [기말: 교수님 p4 를 테스트 평가용으로 다시 작성, 원본은 data/output/original_scripts/p4_predict.py]
+# scripts/p4_predict.py  [기말: 제공된 p4 를 테스트 평가용으로 다시 작성, 원본은 data/output/original_scripts/p4_predict.py]
 # 직접 촬영한 테스트 클립을 학습과 같은 전처리로 처리하고 최종 모델로 예측 (규칙: results/test_protocol.md)
 #   입력: data/test_videos/<사람>/<클래스>_<번호>.mp4|mov   (셀카가 좌우반전 저장됐으면 폴더 이름에 mirror: 예 jiyeon_mirror)   (클래스: slow/again/goodwork/know/dontknow 또는 천천히/다시/수고하다/알다/모르다)
 #   1) 30fps H.264 변환           → data/test_clips/<사람>/<이름>.mp4
